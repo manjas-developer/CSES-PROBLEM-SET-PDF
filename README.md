@@ -6,7 +6,7 @@ A clean, high-contrast black-and-white **A4 PDF** collection of the complete [CS
 
 | Vol | Category | Problem Range | Problems | Pages | File |
 | --- | --- | --- | :---: | :---: | --- |
-| I | Complete Index & Introductory Problems | 1–24 | 24 | 17 | [`cses_problem_set_bnw.pdf`](./cses_problem_set_bnw.pdf) |
+| I | Complete Index & Introductory Problems | 1–24 | 24 | 17 | [`cses_vol1_introductory_problems.pdf`](./cses_vol1_introductory_problems.pdf) |
 | II | Sorting and Searching | 25–59 | 35 | 21 | [`cses_vol2_sorting_searching.pdf`](./cses_vol2_sorting_searching.pdf) |
 | III | Dynamic Programming | 60–82 | 23 | 10 | [`cses_vol3_dynamic_programming.pdf`](./cses_vol3_dynamic_programming.pdf) |
 | IV | Graph Algorithms | 83–118 | 36 | 19 | [`cses_vol4_graph_algorithms.pdf`](./cses_vol4_graph_algorithms.pdf) |
