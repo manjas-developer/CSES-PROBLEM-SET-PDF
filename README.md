@@ -1,6 +1,6 @@
 # CSES Problem Set — Printable Black & White Edition (400 Problems)
 
-A clean, high-contrast black-and-white **A4 PDF** collection of the complete [CSES Problem Set](https://cses.fi/problemset/), split into **18 category volumes** (400 problems, **210 pages total**). Designed for offline competitive programming practice and comfortable printing.
+A clean, high-contrast black-and-white **A4 PDF** collection of the complete [CSES Problem Set](https://cses.fi/problemset/), split into **18 category volumes** (400 problems, **220 pages total**). Designed for offline competitive programming practice and comfortable printing.
 
 ## Volumes
 
