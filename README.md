@@ -43,3 +43,13 @@ A clean, high-contrast black-and-white **A4 PDF** collection of the complete [CS
 ## Credits
 
 All problem statements, constraints, and sample test cases belong to the [CSES Problem Set](https://cses.fi/problemset/) by Antti Laaksonen. This repository only reformats them into printable black-and-white study volumes.
+
+## Contributing & Feedback
+
+Spotted a typo, broken math symbol, formatting glitch, or missing detail in any volume? Contributions are welcome!
+
+- **Found an error?** Open an **Issue** with the volume name, page number, and problem number so it can be fixed quickly.
+- **Want to fix it yourself?** Feel free to fork the repo and submit a **Pull Request** with the updated PDF (or source/layout improvements).
+- **Have a suggestion?** Open an Issue to share ideas for better typography, margins, diagrams, or additional print formats.
+
+Thank you for helping make this collection better for everyone!
